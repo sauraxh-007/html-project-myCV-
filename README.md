@@ -17,8 +17,10 @@ This project is a single-page digital resume designed with pure, semantic HTML. 
 ## 🛠️ Technologies Used
 
 * **HTML5:** Used for structuring the content semantically (`<header>`, `<div>`, headings, paragraphs, and anchor tags).
-## Live Demo
-View the live CV here: [Saurabh Pandey — CV](https://sauraxh-007.github.io/html-project-myCV-/)
+## Links & Reference
+
+* **Live Demo:** [Saurabh Pandey — CV](https://sauraxh-007.github.io/html-project-myCV-/)
+* **Project Inspiration:** [roadmap.sh — Single-Page CV](https://roadmap.sh/projects/single-page-cv)
 
 ## 🚀 How to View Locally
 
