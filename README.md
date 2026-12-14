@@ -1,4 +1,4 @@
-[README .md](https://github.com/user-attachments/files/36330339/README.md)
+
 # Personal CV / Resume Page
 
 A clean, semantic HTML5 Curriculum Vitae (CV) webpage built to showcase my educational background, technical skills, work experience, and professional online presence.
