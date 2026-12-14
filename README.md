@@ -17,6 +17,8 @@ This project is a single-page digital resume designed with pure, semantic HTML. 
 ## 🛠️ Technologies Used
 
 * **HTML5:** Used for structuring the content semantically (`<header>`, `<div>`, headings, paragraphs, and anchor tags).
+## Live Demo
+View the live CV here: [Saurabh Pandey — CV](https://sauraxh-007.github.io/html-project-myCV-/)
 
 ## 🚀 How to View Locally
 
@@ -38,6 +40,7 @@ This project is a single-page digital resume designed with pure, semantic HTML. 
 * [ ] Fix minor typos and add Open Graph (OG) meta tags for better link previews when sharing.
 
 ## 📬 Contact & Links
+
 
 * **Saurabh Pandey**
 * **Email:** [sauraxh@gmail.com](mailto:sauraxh@gmail.com)
